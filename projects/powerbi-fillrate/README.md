@@ -28,5 +28,11 @@ Fill rate by quantity and cost, cost shortfall, monthly trend, the 10 vendors wi
 ![Semantic model](images/semantic-model.png)
 ![Lineage](images/lineage.png)
 
-## Decision supported
+## Incremental refresh
+In production, new purchasing lines arrive daily into Bronze (`Files/Raw/`), are merged incrementally into Silver/Gold Delta tables on `purchase_order_detail_id`, and Direct Lake reads the updated Parquet/Delta files without full dataset reloads.
+
+## Before vs. after (manual Excel)
+- **Before:** manual CSV exports, VLOOKUPs across orders, products and vendors, and slow monthly refreshes prone to broken formulas.
+- **After:** automated Bronze–Silver–Gold lakehouse pipeline and Direct Lake star schema with consistent fill-rate KPIs and instant drill-down by vendor and product category.
 Focus supplier reviews on the vendors and categories with the largest shortfall.
+
