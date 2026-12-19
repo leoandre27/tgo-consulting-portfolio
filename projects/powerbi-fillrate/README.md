@@ -37,3 +37,5 @@ In production, new purchasing lines arrive daily into Bronze (`Files/Raw/`), are
 ## Decision supported
 Focus supplier reviews on the vendors and categories with the largest shortfall.
 
+## Grain
+One row per purchase order line (`purchase_order_detail_id`), dated by `order_date`.
