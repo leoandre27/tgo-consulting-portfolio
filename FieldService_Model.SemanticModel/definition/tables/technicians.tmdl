@@ -1,0 +1,38 @@
+table technicians
+	lineageTag: 8592fab7-cb41-4cd8-a56e-fe5eb6aede42
+	sourceLineageTag: [dbo].[technicians]
+
+	column technician_id
+		dataType: string
+		lineageTag: 5a76eefe-273a-4785-ae02-2f6a00cde104
+		sourceLineageTag: technician_id
+		summarizeBy: none
+		sourceColumn: technician_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column name
+		dataType: string
+		lineageTag: c8adfc17-75d7-454c-9dfd-0159b933c16d
+		sourceLineageTag: name
+		summarizeBy: none
+		sourceColumn: name
+
+		annotation SummarizationSetBy = Automatic
+
+	column base_region
+		dataType: string
+		lineageTag: b7fad93e-597f-4969-b78b-b51801422edd
+		sourceLineageTag: base_region
+		summarizeBy: none
+		sourceColumn: base_region
+
+		annotation SummarizationSetBy = Automatic
+
+	partition technicians = entity
+		mode: directLake
+		source
+			entityName: technicians
+			schemaName: dbo
+			expressionSource: 'DirectLake – FieldService_TGO'
+

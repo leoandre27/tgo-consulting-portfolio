@@ -1,0 +1,9 @@
+expression 'DirectLake – FieldService_TGO' =
+		let
+		    Source = AzureStorage.DataLake("https://onelake.dfs.fabric.microsoft.com/d2632795-afe9-4fa9-8900-ecec4b2f7503/0517b67a-2840-4831-bb20-69a608d094fa", [HierarchicalNavigation=true])
+		in
+		    Source
+	lineageTag: 99587450-0d68-4e58-a12c-5564658df5b5
+
+	annotation PBI_IncludeFutureArtifacts = False
+

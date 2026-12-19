@@ -1,0 +1,97 @@
+table cases_incremental
+	isHidden
+	lineageTag: 22fdfa0f-d3a4-4aa1-8436-cf6ed942b7b5
+	sourceLineageTag: [dbo].[cases_incremental]
+
+	column case_id
+		dataType: string
+		lineageTag: 64701d3a-ba5c-4586-beae-3940c3501b90
+		sourceLineageTag: case_id
+		summarizeBy: none
+		sourceColumn: case_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column machine_id
+		dataType: string
+		lineageTag: cd64df58-1622-46fd-9854-66a9147eba16
+		sourceLineageTag: machine_id
+		summarizeBy: none
+		sourceColumn: machine_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column case_type
+		dataType: string
+		lineageTag: e2750578-314c-4b95-ba52-bf646af0a891
+		sourceLineageTag: case_type
+		summarizeBy: none
+		sourceColumn: case_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column created_date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 6c00ba64-19d0-4c9e-a508-fc6a8310aee6
+		sourceLineageTag: created_date
+		summarizeBy: none
+		sourceColumn: created_date
+
+		annotation SummarizationSetBy = Automatic
+
+	column sla_hours
+		dataType: int64
+		formatString: 0
+		lineageTag: 21679e18-f0ac-4b1f-b3f2-5d5f2050f601
+		sourceLineageTag: sla_hours
+		summarizeBy: sum
+		sourceColumn: sla_hours
+
+		annotation SummarizationSetBy = Automatic
+
+	column technician_id
+		dataType: string
+		lineageTag: c05d51e8-85ec-4a73-8146-562c09fe64ff
+		sourceLineageTag: technician_id
+		summarizeBy: none
+		sourceColumn: technician_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column appointment_date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 12062de4-9a82-4d42-8395-cd1abcfea190
+		sourceLineageTag: appointment_date
+		summarizeBy: none
+		sourceColumn: appointment_date
+
+		annotation SummarizationSetBy = Automatic
+
+	column status
+		dataType: string
+		lineageTag: c191046f-626b-4c6e-bc95-f0abf9c2bf9f
+		sourceLineageTag: status
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = Automatic
+
+	column last_updated
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 051bda47-0e49-4690-bb6a-64e9fd8aebda
+		sourceLineageTag: last_updated
+		summarizeBy: none
+		sourceColumn: last_updated
+
+		annotation SummarizationSetBy = Automatic
+
+	partition cases_incremental = entity
+		mode: directLake
+		source
+			entityName: cases_incremental
+			schemaName: dbo
+			expressionSource: 'DirectLake – FieldService_TGO'
+

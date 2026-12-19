@@ -1,0 +1,98 @@
+table cases
+	lineageTag: 8df7e2d6-ed66-41e8-825a-590a257f2810
+	sourceLineageTag: [dbo].[cases]
+
+	measure 'Total Cases' = COUNTROWS('cases')
+		displayFolder: KPIs
+		lineageTag: 5936cdeb-f1c1-4f0b-950c-6b8fac296acb
+
+	measure 'Open Cases' = CALCULATE(COUNTROWS('cases'), 'cases'[status] <> "closed")
+		displayFolder: KPIs
+		lineageTag: 916ac3d9-6f98-43be-9489-811ccead919c
+
+	measure 'Avg SLA Hours' = AVERAGE('cases'[sla_hours])
+		displayFolder: KPIs
+		lineageTag: 16b84538-043c-4c90-b61a-5a8e7ea8f0c6
+
+	column case_id
+		dataType: string
+		lineageTag: 431a2008-ba1f-4abe-8d0a-16430f713870
+		sourceLineageTag: case_id
+		summarizeBy: none
+		sourceColumn: case_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column machine_id
+		dataType: string
+		lineageTag: bc8d6214-d15c-4e4b-8c41-dd3575cfd873
+		sourceLineageTag: machine_id
+		summarizeBy: none
+		sourceColumn: machine_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column case_type
+		dataType: string
+		lineageTag: 89ff255e-022e-42c3-bceb-e9bd7f84cb7b
+		sourceLineageTag: case_type
+		summarizeBy: none
+		sourceColumn: case_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column created_date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 3ea2fc02-47d9-40c0-94fb-eeaaf10fbe7a
+		sourceLineageTag: created_date
+		summarizeBy: none
+		sourceColumn: created_date
+
+		annotation SummarizationSetBy = Automatic
+
+	column sla_hours
+		dataType: int64
+		formatString: 0
+		lineageTag: 4fcc464d-fd4a-4e75-b9fe-eef25838ee1d
+		sourceLineageTag: sla_hours
+		summarizeBy: sum
+		sourceColumn: sla_hours
+
+		annotation SummarizationSetBy = Automatic
+
+	column technician_id
+		dataType: string
+		lineageTag: f8f77c53-3f71-4d5e-a173-0c73ec218275
+		sourceLineageTag: technician_id
+		summarizeBy: none
+		sourceColumn: technician_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column appointment_date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: da8dda2a-64da-4829-b1fa-778c094f0097
+		sourceLineageTag: appointment_date
+		summarizeBy: none
+		sourceColumn: appointment_date
+
+		annotation SummarizationSetBy = Automatic
+
+	column status
+		dataType: string
+		lineageTag: 7949d137-43a2-427c-90d2-ce78d45be553
+		sourceLineageTag: status
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = Automatic
+
+	partition cases = entity
+		mode: directLake
+		source
+			entityName: cases
+			schemaName: dbo
+			expressionSource: 'DirectLake – FieldService_TGO'
+

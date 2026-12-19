@@ -1,0 +1,74 @@
+table machines
+	lineageTag: 06a92b02-cde1-4521-9500-4ad0a3432069
+	sourceLineageTag: [dbo].[machines]
+
+	column machine_id
+		dataType: string
+		lineageTag: 6f776ef8-76b0-45d2-8b0a-233d6a071984
+		sourceLineageTag: machine_id
+		summarizeBy: none
+		sourceColumn: machine_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column brand
+		dataType: string
+		lineageTag: 8c8605aa-19e5-4e8d-8ff6-b5dddf480471
+		sourceLineageTag: brand
+		summarizeBy: none
+		sourceColumn: brand
+
+		annotation SummarizationSetBy = Automatic
+
+	column model
+		dataType: string
+		lineageTag: 9d83631a-78b8-428b-b5e0-2b644e36648d
+		sourceLineageTag: model
+		summarizeBy: none
+		sourceColumn: model
+
+		annotation SummarizationSetBy = Automatic
+
+	column type
+		dataType: string
+		lineageTag: 027c5f0f-01af-4e32-85ad-361b32e7b4bb
+		sourceLineageTag: type
+		summarizeBy: none
+		sourceColumn: type
+
+		annotation SummarizationSetBy = Automatic
+
+	column category
+		dataType: string
+		lineageTag: 71280784-a680-4b16-b62a-46157efe40dd
+		sourceLineageTag: category
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	column country
+		dataType: string
+		lineageTag: c43411e6-7836-4eb4-8616-e453f47ca15b
+		sourceLineageTag: country
+		summarizeBy: none
+		sourceColumn: country
+
+		annotation SummarizationSetBy = Automatic
+
+	column city
+		dataType: string
+		lineageTag: 5d41d6f6-c2d1-4db5-9657-b9bad7a7f2d0
+		sourceLineageTag: city
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = Automatic
+
+	partition machines = entity
+		mode: directLake
+		source
+			entityName: machines
+			schemaName: dbo
+			expressionSource: 'DirectLake – FieldService_TGO'
+
