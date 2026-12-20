@@ -1,0 +1,8 @@
+relationship cases_machine_id_machines_machine_id
+	fromColumn: cases.machine_id
+	toColumn: machines.machine_id
+
+relationship cases_technician_id_technicians_technician_id
+	fromColumn: cases.technician_id
+	toColumn: technicians.technician_id
+

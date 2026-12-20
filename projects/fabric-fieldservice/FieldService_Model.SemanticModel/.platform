@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "FieldService_Model"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "28ea3c43-3711-834c-4026-4fdb1ccec510"
+  }
+}
