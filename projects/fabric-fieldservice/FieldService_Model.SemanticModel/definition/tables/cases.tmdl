@@ -2,11 +2,13 @@ table cases
 	lineageTag: 8df7e2d6-ed66-41e8-825a-590a257f2810
 	sourceLineageTag: [dbo].[cases]
 
-	measure 'Total Cases' = COUNTROWS('cases')
+	measure 'Total Cases' = DISTINCTCOUNT('cases'[case_id])
+		formatString: 0
 		displayFolder: KPIs
 		lineageTag: 5936cdeb-f1c1-4f0b-950c-6b8fac296acb
 
-	measure 'Open Cases' = CALCULATE(COUNTROWS('cases'), 'cases'[status] <> "closed")
+	measure 'Open Cases' = CALCULATE(DISTINCTCOUNT('cases'[case_id]), 'cases'[status] <> "closed")
+		formatString: 0
 		displayFolder: KPIs
 		lineageTag: 916ac3d9-6f98-43be-9489-811ccead919c
 
