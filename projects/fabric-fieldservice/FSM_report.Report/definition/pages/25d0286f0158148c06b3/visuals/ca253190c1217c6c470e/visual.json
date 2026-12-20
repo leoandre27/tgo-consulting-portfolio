@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.17.0/schema.json",
+  "name": "ca253190c1217c6c470e",
+  "position": {
+    "x": 10,
+    "y": 580,
+    "z": 2,
+    "height": 280,
+    "width": 280,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "kpi",
+    "query": {
+      "queryState": {
+        "Indicator": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cases"
+                    }
+                  },
+                  "Property": "Avg SLA Hours"
+                }
+              },
+              "queryRef": "cases.Avg SLA Hours",
+              "nativeQueryRef": "Avg SLA Hours"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "6ab287b002dd4c93e7be",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "cases"
+              }
+            },
+            "Property": "Avg SLA Hours"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

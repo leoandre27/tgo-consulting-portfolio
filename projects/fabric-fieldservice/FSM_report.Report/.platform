@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "FSM_report"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e83f007a-e414-a660-4e0b-c5478f3e5f59"
+  }
+}
