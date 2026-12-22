@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.17.0/schema.json",
   "name": "15aa4c3a4cb09aae9a38",
   "position": {
     "x": 438,
     "y": 112,
-    "width": 402,
-    "height": 280,
     "z": 6000,
+    "height": 280,
+    "width": 402,
     "tabOrder": 6000
   },
   "visual": {
@@ -28,6 +28,7 @@
               },
               "queryRef": "machines.category",
               "nativeQueryRef": "category",
+              "active": true,
               "displayName": "Category"
             }
           ]
@@ -66,8 +67,7 @@
             },
             "direction": "Descending"
           }
-        ],
-        "isDefaultSort": false
+        ]
       }
     },
     "objects": {

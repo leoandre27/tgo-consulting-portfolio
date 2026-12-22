@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.17.0/schema.json",
   "name": "00858a0c93250e11e7a4",
   "position": {
     "x": 20,
     "y": 476,
-    "width": 612,
-    "height": 224,
     "z": 11000,
+    "height": 224,
+    "width": 612,
     "tabOrder": 11000
   },
   "visual": {
@@ -28,6 +28,7 @@
               },
               "queryRef": "cases.case_type",
               "nativeQueryRef": "case_type",
+              "active": true,
               "displayName": "Case Type"
             }
           ]
@@ -66,8 +67,7 @@
             },
             "direction": "Descending"
           }
-        ],
-        "isDefaultSort": false
+        ]
       }
     },
     "objects": {
